@@ -1,6 +1,6 @@
 # LovelyCarve-Plugins
 
-[LovelyCarve](https://github.com/LovelyTeams/LovelyCarve) 的插件工作区，以 Git 子模块方式部署在主仓库的 `plugins/`。插件在代码里声明自己：身份、分析器、每个分析器产出的记录类型。构建从动态库导出这份声明，写成插件包里的 `plugin.json`。插件本身和它的每种记录类型都必须带一个 SVG 图标，编译进动态库（`Plugin::icon`、`#[record(icon = "icons/<名称>.svg")]`），缺图标的插件不会加载。
+[LovelyCarve](https://github.com/m00que/LovelyCarve) 的插件工作区，以 Git 子模块方式部署在主仓库的 `plugins/`。插件在代码里声明自己：身份、分析器、每个分析器产出的记录类型。构建从动态库导出这份声明，写成插件包里的 `plugin.json`。插件本身和它的每种记录类型都必须带一个 SVG 图标，编译进动态库（`Plugin::icon`、`#[record(icon = "icons/<名称>.svg")]`），缺图标的插件不会加载。
 
 | 目录 | 用途 |
 | --- | --- |
@@ -30,7 +30,7 @@ just fmt
 
 插件包目录包含 `plugin.json`、动态库与 `locales/`；`lc-plugin-host` 位于 LovelyCarve 主程序旁。主仓库的 `just pack-plugins` 为每个插件生成 `.lcpkg`，在 LovelyCarve「设置 → 插件」或命令行 `plugin install` 安装。已发现的插件视为可信代码；隔离进程不提供操作系统权限沙箱。
 
-插件包描述、记录结构与 SDK 见主仓库的 [插件协议](https://github.com/LovelyTeams/LovelyCarve/blob/main/docs/PLUGIN_PROTOCOL.md)，各插件的来源与限制见 [linuxinfo 文档](https://github.com/LovelyTeams/LovelyCarve/blob/main/docs/LINUXINFO.md)与 [iOS 插件文档](https://github.com/LovelyTeams/LovelyCarve/blob/main/docs/IOS_PLUGINS.md)。
+插件包描述、记录结构与 SDK 见主仓库的 [插件协议](https://github.com/m00que/LovelyCarve/blob/main/docs/PLUGIN_PROTOCOL.md)，各插件的来源与限制见 [linuxinfo 文档](https://github.com/m00que/LovelyCarve/blob/main/docs/LINUXINFO.md)与 [iOS 插件文档](https://github.com/m00que/LovelyCarve/blob/main/docs/IOS_PLUGINS.md)。
 
 ## 许可
 
